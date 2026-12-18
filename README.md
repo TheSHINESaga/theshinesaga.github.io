@@ -1,11 +1,20 @@
-# Lab Coats & Scrubs
+# The SHINE Saga
 
-SHINE's interactive newsletter, School of Healthcare Science and Engineering (SHINE), Vellore Institute of Technology, Vellore.
+*Chapters from the School of Healthcare Science and Engineering.*
 
-Where the lab meets the bedside: engineers and scientists in lab coats, clinicians in scrubs.
+The SHINE Saga is the interactive newsletter of the School of Healthcare Science and Engineering (SHINE), Vellore Institute of Technology, Vellore. Each edition is a new chapter in the story of a young school where engineering meets healthcare.
 
-## Editions
+## Chapters
 
-- **Edition 1: The Atlas Edition** (Volume 1, January 2027): https://labcoatsandscrubs.github.io/atlas/
+| Chapter | Edition | Published | Covers | Read |
+|---|---|---|---|---|
+| 1 | The Atlas Edition | January 2027 | Activities up to 31 December 2026 | [Open Chapter 1](./atlas/) |
 
-Editions are numbered after the body: first the bones that carry the number, then the cranial nerves.
+## About the names
+
+Each chapter is named after a part of the human body that carries its number. Atlas is C1, the first vertebra of the spine, the bone that holds up the head.
+
+The name *The SHINE Saga* was chosen by the Dean of SHINE, Prof. Geetha Manivasagam.
+
+---
+School of Healthcare Science and Engineering, Vellore Institute of Technology, Vellore, Tamil Nadu, India.
